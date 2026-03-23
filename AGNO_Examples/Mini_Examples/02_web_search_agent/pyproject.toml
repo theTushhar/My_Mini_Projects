@@ -1,0 +1,11 @@
+[project]
+name = "02-web-search-agent"
+version = "0.1.0"
+description = "Agent with web search capability"
+requires-python = ">=3.12"
+dependencies = [
+    "agno",
+    "openai",
+    "duckduckgo-search",
+    "python-dotenv",
+]

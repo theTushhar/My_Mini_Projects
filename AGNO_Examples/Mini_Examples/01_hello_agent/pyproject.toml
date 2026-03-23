@@ -1,0 +1,10 @@
+[project]
+name = "01-hello-agent"
+version = "0.1.0"
+description = "Basic agent example using Agno"
+requires-python = ">=3.12"
+dependencies = [
+    "agno",
+    "ollama",
+    "python-dotenv",
+]

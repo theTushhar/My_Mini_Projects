@@ -1,0 +1,11 @@
+[project]
+name = "03-multi-agent"
+version = "0.1.0"
+description = "Multi-agent collaboration example"
+requires-python = ">=3.12"
+dependencies = [
+    "agno",
+    "openai",
+    "groq",
+    "python-dotenv",
+]
